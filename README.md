@@ -1,4 +1,4 @@
-## Eu ainda não sei o que sou e o que faço. Portanto, serei e farei sem obstaculos.
+## Eu ainda não sei o que sou e o que faço. Portanto, serei e farei sem obstáculo.
 
 <!--
 **BruYannz/BruYannz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
